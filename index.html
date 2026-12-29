@@ -1,43 +1,95 @@
 <!DOCTYPE html>
 <html>
 <head>
-    <title>Simple Calculator</title>
+    <title>LearnHub - Education</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <div class="calculator">
-        <h2>Calculator</h2>
+    <!-- Navbar -->
+    <header>
+        <h2>LearnHub.</h2>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#courses">Courses</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+        </nav>
+        <a href="#courses" class="btn">Explore</a>
+    </header>
 
-        <input type="text" id="display" readonly>
-
-        <div class="buttons">
-            <button onclick="clearDisplay()" class="clear">C</button>
-            <button onclick="deleteLast()">DEL</button>
-            <button onclick="appendValue('%')">%</button>
-            <button onclick="appendValue('/')">÷</button>
-
-            <button onclick="appendValue('7')">7</button>
-            <button onclick="appendValue('8')">8</button>
-            <button onclick="appendValue('9')">9</button>
-            <button onclick="appendValue('*')">×</button>
-
-            <button onclick="appendValue('4')">4</button>
-            <button onclick="appendValue('5')">5</button>
-            <button onclick="appendValue('6')">6</button>
-            <button onclick="appendValue('-')">−</button>
-
-            <button onclick="appendValue('1')">1</button>
-            <button onclick="appendValue('2')">2</button>
-            <button onclick="appendValue('3')">3</button>
-            <button onclick="appendValue('+')">+</button>
-
-            <button onclick="appendValue('0')" class="zero">0</button>
-            <button onclick="appendValue('.')">.</button>
-            <button onclick="calculate()" class="equal">=</button>
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="content">
+            <h1>Learn Today,<br>
+                Lead Tomorrow.</h1>
+            <p>
+                Discover new skills and build your future
+                with our simple and exciting online courses.
+            </p>
+            <a href="#courses" class="btn">Start Learning</a>
         </div>
-    </div>
 
-    <script src="script.js"></script>
+        <div class="image">
+            <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?w=600"
+            alt="Students learning together">
+        </div>
+    </section>
+
+    <!-- Courses -->
+    <section class="courses" id="courses">
+        <h2>Explore Our Courses</h2>
+        <p>Choose your path and develop your skills.</p>
+
+        <div class="cards">
+            <div class="card">
+                <h3>Web Development</h3>
+                <p>Learn HTML, CSS and JavaScript.</p>
+            </div>
+
+            <div class="card">
+                <h3>Programming</h3>
+                <p>Start coding with Python and Java.</p>
+            </div>
+
+            <div class="card">
+                <h3>UI / UX Design</h3>
+                <p>Create beautiful and useful designs.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- About -->
+    <section class="about" id="about">
+        <h2>Why Choose LearnHub?</h2>
+        <p>
+            Learn at your own pace with easy lessons,
+            practical projects and beginner-friendly guidance.
+        </p>
+    </section>
+
+    <!-- Statistics -->
+    <section class="stats">
+        <div>
+            <h2>1K+</h2>
+            <p>Students</p>
+        </div>
+        <div>
+            <h2>50+</h2>
+            <p>Courses</p>
+        </div>
+        <div>
+            <h2>20+</h2>
+            <p>Expert Mentors</p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact">
+        <h2>LearnHub.</h2>
+        <p>Learn Something New Every Day.</p>
+        <p>© 2026 LearnHub. All Rights Reserved.</p>
+    </footer>
+
 </body>
 </html>
